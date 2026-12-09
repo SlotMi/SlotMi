@@ -1,0 +1,28 @@
+# SlotMi — Automatic Visa Appointment Booking & Tourism Office Management
+
+> SlotMi is a desktop (Windows) and mobile (Android) automation platform for real-time visa appointment monitoring, automatic slot booking, traveler CRM, and tourism office operations across 17 application countries and 14 providers.
+
+## Official Links
+- Website: https://slotmi.github.io/SlotMi/
+- GitHub Organization: https://github.com/SlotMi
+- Dailymotion Channel: https://www.dailymotion.com/SlotMi
+- Telegram: https://t.me/SlotsScraps
+- WhatsApp: https://wa.me/201200655872
+
+## Supported Providers & Key Regions
+- BLS International (Spain Visa: Morocco, Pakistan, Algeria, India, Mauritania)
+- VFS Global (Guinea to Portugal, Egypt, Morocco, Pakistan, India, Netherlands)
+- TLScontact (Morocco, Turkey)
+- Goethe-Institut (Pakistan, India, Tunisia)
+
+## Video Demos (Dailymotion)
+- Automatic Visa Appointment Booking Software for BLS International | SlotMi: https://www.dailymotion.com/video/xc3neje
+- Multi-System Automatic BLS Appointment Booking Bot | SlotMi Automation: https://www.dailymotion.com/video/xc3nejm
+- BLS Morocco Automatic Visa Appointment Booking | SlotMi Bot: https://www.dailymotion.com/video/xc3nejq
+- Goethe Pakistan Automatic Appointment Booking | SlotMi Exam Slot Bot: https://www.dailymotion.com/video/xc3nejy
+- VFS Global Automatic Appointment Booking: Guinea to Portugal | SlotMi: https://www.dailymotion.com/video/xc3neji
+- BLS Pakistan Automatic Visa Appointment Booking | SlotMi Bot: https://www.dailymotion.com/video/xc3nip6
+- Automatic Visa Appointment Booking Software for Pakistan | SlotMi: https://www.dailymotion.com/video/xc3nip2
+- BLS Algeria Automatic Appointment Booking Bot for Android | SlotMi: https://www.dailymotion.com/video/xc3nipi
+- SlotMi Automatic Appointment Booking Demo | Fast Visa Slot Reservation: https://www.dailymotion.com/video/xc3nipa
+- Android Automatic Booking for Pakistan BLS Visa Appointments | SlotMi: https://www.dailymotion.com/video/xc3nipe
