@@ -140,6 +140,25 @@ stateDiagram-v2
 
 <br/>
 
+## 🎬 Video Demos
+
+Watch live demonstrations of **SlotMi** automatic appointment booking across BLS International, VFS Global, and Goethe-Institut portals:
+
+| Provider / Region | Demo Title | Watch |
+| :--- | :--- | :--- |
+| **BLS International** | Automatic Visa Appointment Booking Software for BLS International | [Watch on Dailymotion](https://www.dailymotion.com/video/xc3neje) |
+| **BLS Multi-System** | Multi-System Automatic BLS Appointment Booking Bot | [Watch on Dailymotion](https://www.dailymotion.com/video/xc3nejm) |
+| **BLS Morocco** | BLS Morocco Automatic Visa Appointment Booking | [Watch on Dailymotion](https://www.dailymotion.com/video/xc3nejq) |
+| **BLS Pakistan** | BLS Pakistan Automatic Visa Appointment Booking | [Watch on Dailymotion](https://www.dailymotion.com/video/xc3nip6) |
+| **BLS Pakistan (Android)** | Android Automatic Booking for Pakistan BLS Visa Appointments | [Watch on Dailymotion](https://www.dailymotion.com/video/xc3nipe) |
+| **BLS Algeria (Android)** | BLS Algeria Automatic Appointment Booking Bot for Android | [Watch on Dailymotion](https://www.dailymotion.com/video/xc3nipi) |
+| **Pakistan Overview** | Automatic Visa Appointment Booking Software for Pakistan | [Watch on Dailymotion](https://www.dailymotion.com/video/xc3nip2) |
+| **VFS Guinea → Portugal** | VFS Global Automatic Appointment Booking: Guinea to Portugal | [Watch on Dailymotion](https://www.dailymotion.com/video/xc3neji) |
+| **Goethe Pakistan** | Goethe Pakistan Automatic Appointment Booking | [Watch on Dailymotion](https://www.dailymotion.com/video/xc3nejy) |
+| **General Demo** | SlotMi Automatic Appointment Booking Demo | [Watch on Dailymotion](https://www.dailymotion.com/video/xc3nipa) |
+
+<br/>
+
 ## ⚠️ Disclaimer
 
 This tool automates interactions with third-party appointment/visa provider websites. You are responsible for using it in accordance with the target provider's terms of service and any applicable local regulations. The developer is not responsible for accounts suspended, appointments lost, or any consequence resulting from misuse.
