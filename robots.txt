@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://slotmi.github.io/SlotMi/sitemap.xml
