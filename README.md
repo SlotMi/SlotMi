@@ -14,9 +14,9 @@
 
 <br/>
 
-<img src="https://img.shields.io/github/v/release/YOUR-USERNAME/slotmi?style=for-the-badge&label=LATEST%20RELEASE&color=3F7FE0&labelColor=0F2744"/>
-<img src="https://img.shields.io/github/downloads/YOUR-USERNAME/slotmi/total?style=for-the-badge&label=DOWNLOADS&color=6AA9FF&labelColor=0F2744"/>
-<img src="https://img.shields.io/github/stars/YOUR-USERNAME/slotmi?style=for-the-badge&color=F0B36A&labelColor=0F2744"/>
+<a href="https://slotmi.github.io/SlotMi/"><img src="https://img.shields.io/badge/WEBSITE-slotmi.github.io-3F7FE0?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0F2744"/></a>
+<a href="https://github.com/SlotMi?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-73%2B%20TOOLS-6AA9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0F2744"/></a>
+<a href="https://github.com/SlotMi/SlotMi"><img src="https://img.shields.io/github/stars/SlotMi/SlotMi?style=for-the-badge&color=F0B36A&labelColor=0F2744"/></a>
 
 </div>
 
