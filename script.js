@@ -17,7 +17,7 @@
      This is the ONLY place the download destination needs to change —
      every "Download for Windows" button reads from it. */
   var CONFIG = {
-    DOWNLOAD_URL: 'https://www.mediafire.com/file/gch7d1ybxopg7sc/SlotMiBot-Setup.exe/file',
+    DOWNLOAD_URL: 'https://www.mediafire.com/file/65bvs0m20itdviv/SlotMiBot-Setup.exe/file',
     DOWNLOAD_ANDROID_URL: 'https://www.mediafire.com/file/ff7yotw4ysjmj1u/SlotMi.apk/file'
   };
 
